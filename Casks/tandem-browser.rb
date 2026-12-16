@@ -1,6 +1,6 @@
 cask "tandem-browser" do
-  version "0.2.5"
-  sha256 "dde172100566d9cebfcc9caf37d5a925c056c99b4f74aafaa78e82c3baec25ff"
+  version "0.2.6"
+  sha256 "5eb49a6cc13f3356b6b2cfd1130db5a72397ad998d13bec0b43dfef3574bd4f9"
 
   url "https://github.com/Benglennon123/tandem/releases/download/v#{version}/tandem.dmg"
   name "tandem"
